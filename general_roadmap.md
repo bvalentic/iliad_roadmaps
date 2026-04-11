@@ -536,7 +536,6 @@ Todos:
 [] Design schema for trades, model predictions, and signals
   [] Calendar events and other rarely-updated data?
 [] Choose and set up a database (e.g. PostgreSQL) for transaction and reference data
-[] Implement data ingestion pipeline for OHLCV and any derived features (Returns, Range, etc.)
 [] Add redis caching layer
 
 #### Market DB
@@ -565,6 +564,7 @@ Emits to:
 
 Todos:
 [] Design schema for ticker history, OHLCV data, and other high-volume entries
+[] Implement data ingestion pipeline for OHLCV and any derived features (Returns, Range, etc.)
 [] Choose and set up a database (e.g. QuestDB) for market data
 [] Add data validation and quality checks: missing bars, stale prices, outlier returns
 [] Define a data retention policy and archiving strategy for historical records
